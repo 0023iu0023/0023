@@ -1,0 +1,15 @@
+/* Reset + base para que NO te centre todo como el template de Vite */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
